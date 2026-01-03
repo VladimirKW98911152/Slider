@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слайдер проектов</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slider">
+        <!-- Левая часть с текстом -->
+        <div class="slider-left">
+            <div class="completed-header">
+                <h2 class="completed">COMPLETED</h2>
+                <h2 class="projects">PROJECTS -----------------</h2>
+            </div>
+            
+            <div class="description">
+                <p>Only a small part of the work performed by our company is presented</p>
+                <p>on the site. For 14 years on in the construction</p>
+                <p>market we have made happy more that 1000 families</p>
+            </div>
+            
+            <div class="project-details">
+                <div class="detail-column">
+                    <div class="detail-item">
+                        <h3 class="detail-title gold">CITY:</h3>
+                        <p class="detail-value" id="city-value">Rostov-on-Don <br> LCD admiral</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3 class="detail-title gold">APARTMENT AREA:</h3>
+                        <p class="detail-value" id="area-value">81 m2</p>
+                    </div>
+                </div>
+                <div class="detail-column">
+                    <div class="detail-item">
+                        <h3 class="detail-title gold">REPAIR TIME:</h3>
+                        <p class="detail-value" id="time-value">3.5 months</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3 class="detail-title gold">REPAIR COST:</h3>
+                        <p class="detail-value" id="cost-value">Upon request</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Навигация -->
+            <div class="navigation">
+                <div class="arrow prev">
+                    <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 7H41.5" stroke="white"/>
+                        <path d="M7 1L1 7L7 13" stroke="white"/>
+                    </svg>
+                </div>
+                
+                <div class="dots">
+                    <div class="dot active" data-index="0"></div>
+                    <div class="dot" data-index="1"></div>
+                    <div class="dot" data-index="2"></div>
+                </div>
+                
+                <div class="arrow next">
+                    <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 7H41.5" stroke="white"/>
+                        <path d="M35 13L41 7L35 1" stroke="white"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Правая часть с изображением -->
+        <div class="slider-right">
+            <!-- Названия проектов сверху -->
+            <div class="project-names">
+                <div class="project-name" data-index="0">ROSTOV-ON-DON, ADMIRAL</div>
+                <div class="project-name" data-index="1">SOCHI THIEVES</div>
+                <div class="project-name" data-index="2">ROSTOV-ON-DON PATRIOTIC</div>
+            </div>
+            
+            <!-- Основное изображение -->
+            <div class="main-image">
+                <img id="slider-image" src="" alt="Проект">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
